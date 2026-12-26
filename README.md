@@ -2,7 +2,7 @@
 
 **科技创新成果与可核查经历 / Curated evidence of student innovation**
 
-[个人 GitHub 主页](https://github.com/zhangyixuan1122) · [个人官网](https://zhangyixuan.xyz) · [ZYX Lab](https://github.com/zhangyixuan1122/zyxlab)
+[个人 GitHub 主页](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz) · [ZYX Lab](https://github.com/ZYXStudio/zyxlab)
 
 ## 2026｜项目与赛事
 
@@ -13,7 +13,7 @@
 | 全球 AI+材料创新应用大赛 | 《智材学伴》决赛现场展示及答辩；获赛事认可 | [决赛公开报道](https://www.sohu.com/a/1084548048_121117468) |
 | 全球 AI+材料创新应用大赛科创训练营 | 课程及实践交流，取得结业证书 | [训练营公开报道（同篇）](https://www.sohu.com/a/1084548048_121117468) |
 | 第40届保定市青少年科技创新大赛 | 《广深组合型人工智能交通路网分析系统》三等奖 | [公开名单](https://www.bdkxw.org.cn/Public/Admin/2026/03/26/93070735.pdf) |
-| Hackbridge × neXus AI Hackathon 2027 | ThinkBridge 项目研发与参赛；检查点2已提交，未获最终成绩 | [项目仓库](https://github.com/zhangyixuan1122/ThinkBridge) |
+| Hackbridge × neXus AI Hackathon 2027 | ThinkBridge 项目研发与参赛；检查点2已提交，未获最终成绩 | [项目仓库](https://github.com/ZYXStudio/ThinkBridge) |
 
 ## 校园实践与成长
 
@@ -23,10 +23,10 @@
 
 ## 技术项目索引
 
-- [ThinkBridge · AI 教育与 CRP](https://github.com/zhangyixuan1122/ThinkBridge)
-- [AI Resource Manager · 民用资源管理研究档案](https://github.com/zhangyixuan1122/ai-resource-manager)
-- [AI Materials Education · 智材学伴](https://github.com/zhangyixuan1122/AI-Materials-Education)
-- [ZYX Lab · AI+材料公开文章](https://github.com/zhangyixuan1122/zyxlab)
+- [ThinkBridge · AI 教育与 CRP](https://github.com/ZYXStudio/ThinkBridge)
+- [AI Resource Manager · 民用资源管理研究档案](https://github.com/ZYXStudio/ai-resource-manager)
+- [AI Materials Education · 智材学伴](https://github.com/ZYXStudio/AI-Materials-Education)
+- [ZYX Lab · AI+材料公开文章](https://github.com/ZYXStudio/zyxlab)
 
 ## 记录规则
 
@@ -35,5 +35,5 @@
 3. 已参赛、等待审核和已获奖严格区分。
 4. 只展示必要的公开信息及来源，不公开证书编号、二维码、联系方式、个人档案、团队内部代码或商业资料。
 
-参考：[既有媒体报道索引](https://github.com/zhangyixuan1122/zhangyixuan/blob/main/MEDIA.md)。
+参考：[既有媒体报道索引](https://github.com/ZYXStudio/zhangyixuan/blob/main/MEDIA.md)。
 
