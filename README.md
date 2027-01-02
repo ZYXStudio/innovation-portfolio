@@ -13,7 +13,12 @@
 | 全球 AI+材料创新应用大赛 | 《智材学伴》决赛现场展示及答辩；获赛事认可 | [决赛公开报道](https://www.sohu.com/a/1084548048_121117468) |
 | 全球 AI+材料创新应用大赛科创训练营 | 课程及实践交流，取得结业证书 | [训练营公开报道（同篇）](https://www.sohu.com/a/1084548048_121117468) |
 | 第40届保定市青少年科技创新大赛 | 《广深组合型人工智能交通路网分析系统》三等奖 | [公开名单](https://www.bdkxw.org.cn/Public/Admin/2026/03/26/93070735.pdf) |
-| Hackbridge × neXus AI Hackathon 2027 | ThinkBridge 项目研发与参赛；检查点2已提交，未获最终成绩 | [项目仓库](https://github.com/ZYXStudio/ThinkBridge) |
+| Hackbridge × neXus AI Hackathon 2027 | ThinkBridge 团队项目；检查点2已通过，检查点3仍在推进，未获最终成绩 | [项目仓库](https://github.com/ZYXStudio/ThinkBridge) |
+
+## 跨年项目与近期研发（2027 年 1 月）
+
+- **智跃星峰 · StarClimb**：团队跨年黑客松互动叙事作品，探索 AI 时代的文明选择与后果表达。见[公开项目复盘](https://zhuanlan.zhihu.com/p/2122457383255527910)和[通用交互验证清单](docs/hackathon-playtest-checklist.md)。目前这是一份公开方法与实践记录，并非完整开源游戏或正式发布。
+- **ThinkBridge**：持续推进独立解题与分级引导流程；[公开研发日志](https://github.com/ZYXStudio/ThinkBridge/blob/main/CHANGELOG.md)区分独立候选版、模拟服务测试、正式团队版本以及尚待验证的教学效果。
 
 ## 校园实践与成长
 
@@ -78,7 +83,7 @@
 - [ ] 准备一个最重要的不足及下一步验证办法，不以更精美的界面代替证据。
 - [ ] 按当届官方通知核对材料、时间及赛制。
 
-延伸阅读：[高中生参加科技创新大赛，项目答辩应该如何准备？我的四个检查问题（张译轩，知乎）](https://zhuanlan.zhihu.com/p/2120137481404339535)。
+延伸阅读：[科创答辩的四个检查问题](https://zhuanlan.zhihu.com/p/2120137481404339535) · [黑客松交互叙事验证：双轮单变量检查表](docs/hackathon-playtest-checklist.md)。
 
 
 参考：[既有媒体报道索引](https://github.com/ZYXStudio/zhangyixuan/blob/main/MEDIA.md)。
