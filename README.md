@@ -2,7 +2,7 @@
 
 **科技创新成果与可核查经历 / Curated evidence of student innovation**
 
-[个人 GitHub 主页](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz) · [ZYX Lab](https://github.com/ZYXStudio/zyxlab)
+[个人 GitHub 主页](https://github.com/ZYXStudio) · [个人官网](https://zhangyixuan.xyz) · [ZYX Studio](https://github.com/ZYXStudio/zyxlab)
 
 ## 2026｜项目与赛事
 
@@ -26,7 +26,7 @@
 - [ThinkBridge · AI 教育与 CRP](https://github.com/ZYXStudio/ThinkBridge)
 - [AI Resource Manager · 民用资源管理研究档案](https://github.com/ZYXStudio/ai-resource-manager)
 - [AI Materials Education · 智材学伴](https://github.com/ZYXStudio/AI-Materials-Education)
-- [ZYX Lab · AI+材料公开文章](https://github.com/ZYXStudio/zyxlab)
+- [ZYX Studio · AI+材料公开文章](https://github.com/ZYXStudio/zyxlab)
 
 ## 记录规则
 
